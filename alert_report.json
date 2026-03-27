@@ -1,0 +1,17 @@
+{
+  "video": "0",
+  "total_frames_processed": 79,
+  "fps": 30.0,
+  "duration_seconds": 2.63,
+  "students_tracked": 1,
+  "students_flagged": 0,
+  "total_alerts": 0,
+  "alerts": [],
+  "per_student_summary": {
+    "1": {
+      "total_frames": 45,
+      "alerts": 0,
+      "details": []
+    }
+  }
+}
